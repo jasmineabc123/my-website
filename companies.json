@@ -1,0 +1,5 @@
+[
+  {"id":"food-001","companyName":"샘플 식품기업 A","categories":["Food"],"subCategory":"Food & Beverage","products":[{"name":"대표 건강음료","description":"국내산 원료를 활용한 건강음료입니다.","hsCode":"2202.99"}],"image":""},
+  {"id":"beauty-001","companyName":"샘플 뷰티기업 B","categories":["Beauty"],"subCategory":"Skincare","products":[{"name":"스킨케어 세트","description":"한국 화장품 제조 기술을 기반으로 한 제품입니다.","hsCode":"3304.99"}],"image":""},
+  {"id":"living-001","companyName":"샘플 생활용품기업 C","categories":["Living"],"subCategory":"Household Goods","products":[{"name":"생활용품 세트","description":"일상에서 사용하는 생활용품입니다.","hsCode":"3924.90"}],"image":""}
+]

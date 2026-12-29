@@ -1,12 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>내 사이트</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K-Expo Tokyo 2027 | Korean Exhibitors</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>안녕하세요</h1>
-  <p>첫 번째 GitHub 사이트입니다.</p>
+  <div id="accessGate" class="gate">
+    <div class="gate-card">
+      <div class="eyebrow">KOREA EXPO TOKYO 2027</div>
+      <h1>Supplier Directory</h1>
+      <p>한국기업을 검색하고 미팅 희망기업을 선택해 주세요.</p>
+      <button class="primary" id="enterDemo">디렉터리 보기</button>
+    </div>
+  </div>
+
+  <main id="app" class="app" hidden>
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">KOREA EXPO TOKYO 2027</div>
+        <strong>한국기업 리스트 및 미팅 예약</strong>
+      </div>
+      <button class="cart-button" id="openCart">My Meeting List <span id="cartCount">0</span></button>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">KOREAN EXHIBITORS</p>
+      <h1>Find your next Korean business partner.</h1>
+      <p>기업명, 제품명 또는 카테고리로 검색한 뒤 미팅을 희망하는 기업을 리스트에 추가하세요.</p>
+    </section>
+
+    <section class="toolbar">
+      <label class="search"><span>⌕</span><input id="search" placeholder="기업명, 제품명, HS Code 검색"></label>
+      <select id="category"><option value="">전체 카테고리</option></select>
+      <select id="subCategory"><option value="">전체 세부 카테고리</option></select>
+      <button class="reset" id="reset">초기화</button>
+    </section>
+    <div class="result-row"><span id="resultCount"></span><span>관심 기업을 선택하면 오른쪽 상단 리스트에서 확인할 수 있습니다.</span></div>
+    <section id="companyGrid" class="grid"></section>
+  </main>
+
+  <dialog id="detailDialog" class="dialog"><div id="detailContent"></div></dialog>
+  <dialog id="cartDialog" class="dialog cart-dialog"><div id="cartContent"></div></dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
