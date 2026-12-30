@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sample-1",
+    "name": "サンプル企業 A",
+    "category": "食品",
+    "product": "健康飲料",
+    "description": "製品説明を掲載予定です。",
+    "image": "",
+    "website": "",
+    "catalog": "",
+    "certification": ""
+  },
+  {
+    "id": "sample-2",
+    "name": "サンプル企業 B",
+    "category": "ビューティー",
+    "product": "スキンケア",
+    "description": "製品説明を掲載予定です。",
+    "image": "",
+    "website": "",
+    "catalog": "",
+    "certification": ""
+  },
+  {
+    "id": "sample-3",
+    "name": "サンプル企業 C",
+    "category": "生活用品",
+    "product": "キッチン用品",
+    "description": "製品説明を掲載予定です。",
+    "image": "",
+    "website": "",
+    "catalog": "",
+    "certification": ""
+  }
+]
