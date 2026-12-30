@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const BRIDGE_URL='https://script.google.com/macros/s/AKfycbx-ci4F4bKWusCcbvcIg0L4R3QslXcrw20RqxdbIt18/dev';
+  const BRIDGE_URL='https://script.google.com/macros/s/AKfycbzLIe7J7cLcS4u9c-_iuokxQ9YRLr15SQknbD770kTtyvapIkY5NqHyyYVraV9YrCgo2Q/exec';
   const CHANNEL='kexpo-auth-test-v1';
   const header=document.querySelector('header'),siteTitle=header.querySelector('.site-title');
   const style=document.createElement('style');style.textContent='.auth-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.auth-controls button,.auth-test-box button{padding:8px 13px;background:#a34772;color:#fff;border:0;border-radius:8px;cursor:pointer}.auth-company{color:#a34772;font-size:14px;margin-left:12px}.auth-test-box{max-width:680px;width:calc(100% - 32px);border:1px solid #eedee5;border-radius:14px;padding:24px;box-shadow:0 8px 35px #0003}.auth-test-box::backdrop{background:#0007}.auth-test-box input{padding:10px;max-width:100%;border:1px solid #ccc;border-radius:6px}.auth-test-status{white-space:pre-wrap;color:#8f335b}.auth-my-content{white-space:pre-wrap;line-height:1.7}';document.head.appendChild(style);
