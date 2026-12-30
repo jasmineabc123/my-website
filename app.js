@@ -24,7 +24,7 @@ function updateMeetingSession(){
   if(!window.kexpoMeeting || !window.kexpoMeeting.isLoggedIn()){
     const note=document.createElement('p'); note.textContent='商談申請には、ページ上部のログインボタンからログインしてください。'; meetingPanel.appendChild(note); return;
   }
-  const frame=document.createElement('iframe');frame.title='商談申請';frame.src='meeting-ui.html?v=20261231-meeting-view-1';frame.style.cssText='width:100%;height:1200px;border:0;display:block';meetingPanel.appendChild(frame);
+  const frame=document.createElement('iframe');frame.title='商談申請';frame.src='meeting-ui.html?v=20261231-schedule-notice-1';frame.style.cssText='width:100%;height:1200px;border:0;display:block';meetingPanel.appendChild(frame);
 }
 window.addEventListener('kexpo-session-change',updateMeetingSession);
 window.addEventListener('load',updateMeetingSession);
