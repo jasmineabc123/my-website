@@ -147,6 +147,16 @@ body{background:#fff}
 @media(max-width:700px){#home .overview-layout .event-info,#home .report-layout .event-info{grid-template-columns:minmax(125px,145px) minmax(0,1fr)}#home .event-info dt{font-size:13px;padding:10px 4px}}
 
 .official-site-link{text-align:center;justify-content:center}
+
+/* Home palette: navy text and rules with restrained pink accents */
+.welcome-heading h1{color:#1e3152}.welcome #event-countdown{background:#f4f6f9;border-color:#e3e8ef;color:#485c78}
+#home .section-sticky{border-left-color:#213757;border-bottom-color:#e6e8ec;color:#1e3152;background:rgba(255,255,255,.98)}
+#home>h2{border-left-color:#213757;color:#1e3152;border-bottom-color:#e6e8ec}
+#home .event-info{border-color:#e1e4e9}#home .event-info dt{background:#f1f3f6;color:#263b5a}#home .event-info dd{background:#fff;color:#303640}#home .event-info dt,#home .event-info dd{border-bottom-color:#e8e9ec}
+#home .overview-guide,#home .report-guide{background:#f8f9fb;border-color:#e5e8ed}#home .overview-guide h3,#home .report-guide h3{color:#213757}#home .overview-guide p,#home .report-guide p{color:#596270}#home .overview-guide-label,#home .report-guide-label{color:#6c7b90}
+#home .overview-guide-links a{background:#fff;border-color:#e0e4e9;color:#263b5a}#home .overview-guide-links a:hover,#home .overview-guide-links a:focus-visible{background:#f3f5f8}
+#home .stats div,#home .stats div:nth-child(even){background:#fff5f8;border-color:#ecdde3}#home .stats strong,#home .stats div:nth-child(even) strong{color:#213757}#home .stats span,#home .stats div:nth-child(even) span{color:#46566c}
+#home .gallery-title{color:#213757}
 </style><section id="registration"><h2>バイヤー参加登録</h2><p>K-Expo Tokyo 2027への参加を希望されるバイヤーの皆様は、下記の参加申込書をご提出ください。</p><div class="panel"><h3>マッチング方式に関するご案内</h3><p>本展示会は展示と商談会が一体となった形式のため、円滑な商談スケジュールの調整を目的に「事前マッチング制」を採用しております。</p><p>バイヤー様のご希望時間を最優先に調整させていただきますので、事前マッチングへのご協力をお願い申し上げます。</p><p>※ 当日の自由な観覧（ウォークイン）をご希望の場合も、事前に関心企業をご選択いただくことで、より効率的なご案内が可能となります。</p></div><div class="cards"><div class="card"><h3>Googleフォーム（推奨）</h3><p>下記のフォームにご記入のうえ、ご提出ください。</p><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfg-34Jr2dPyNTAoG29E67TL-b37InSVnJeGUTrnCX0KuoRVw/viewform" target="_blank" rel="noopener">Googleフォーム</a></div><div class="card"><h3>Googleドキュメント</h3><p>Googleフォームへの入力が難しい場合は、下記のGoogleドキュメントにご記入のうえ、同ドキュメントに記載されているメールアドレス宛にご提出ください。</p><a class="button" href="https://drive.google.com/file/d/12_VJYA8ljMHjoV8Kf-BPiRdw3QR_bTjM/view" target="_blank" rel="noopener">Googleドキュメント</a></div></div><p>※ 提出期限：後日お知らせします</p></section>
 <section id="directory"><h2>韓国企業リスト</h2><p class="muted">企業情報はアクセスコードなしでご覧いただけます。</p><div class="toolbar"><input id="search" placeholder="企業名・製品名を検索"><select id="category"><option value="">すべてのカテゴリー</option><option>食品</option><option>ビューティー</option><option>生活用品</option></select></div><div id="cards" class="cards"></div></section>
 <section id="meeting"><h2>商談申請</h2><div class="panel"><p>商談を希望する企業を選択し、バイヤーコードを入力してください。</p><div id="selection"></div><label>バイヤーコード <input id="code" autocomplete="off"></label><p><button id="submit">商談希望を送信</button></p><p id="status" class="message" role="status">現在はデモ版です。申請先の設定が完了するまで送信できません。</p></div></section>
