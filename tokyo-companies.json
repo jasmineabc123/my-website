@@ -8,7 +8,19 @@
     "image": "",
     "website": "",
     "catalog": "",
-    "certification": ""
+    "certification": "",
+    "products": [
+      {
+        "name": "健康飲料",
+        "image": "",
+        "description": "製品説明を掲載予定です。"
+      },
+      {
+        "name": "サンプル製品 2",
+        "image": "",
+        "description": "こちらは表示確認用のサンプル製品です。"
+      }
+    ]
   },
   {
     "id": "sample-2",
