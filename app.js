@@ -17,14 +17,14 @@ function render(){
   add('前へ',currentPage-1,currentPage===1,false);for(let n=1;n<=totalPages;n++)add(String(n),n,false,n===currentPage);add('次へ',currentPage+1,currentPage===totalPages,false);
 }
 function showDetail(id){const c=companies.find(x=>String(x.id)===id);if(!c)return;let d=el('companyDetail');if(!d){d=document.createElement('dialog');d.id='companyDetail';d.style.cssText='max-width:650px;width:90%;border:1px solid #eedee5;border-radius:14px;padding:24px';document.body.appendChild(d)}let image=c.image&&safeLink(c.image);d.innerHTML=`<button type="button" data-close style="float:right">閉じる</button><h2>${esc(c.name)}</h2><p>${esc(c.category)}</p>${image?`<img src="${esc(image)}" alt="${esc(c.product||c.name)}" style="width:100%;max-height:320px;object-fit:contain">`:''}<h3>${esc(c.product)}</h3><p>${esc(c.description||'製品情報は準備中です。')}</p><p>認証：${esc(c.certification||'準備中')}</p>${link('ホームページ',c.website)}${link('カタログ',c.catalog)}`;d.querySelector('[data-close]').onclick=()=>d.close();d.showModal()}
-el('cards').addEventListener('click',e=>{let b=e.target.closest('[data-detail]');if(b)location.href='company.html?id='+encodeURIComponent(b.dataset.detail)});el('search').addEventListener('input',()=>{currentPage=1;render()});el('category').addEventListener('change',()=>{currentPage=1;render()});
+el('cards').addEventListener('click',e=>{let b=e.target.closest('[data-detail]');if(b)location.href='company.html?v=20261231-all-detail-1&id='+encodeURIComponent(b.dataset.detail)});el('search').addEventListener('input',()=>{currentPage=1;render()});el('category').addEventListener('change',()=>{currentPage=1;render()});
 const meetingPanel=el('meeting').querySelector('.panel');
 function updateMeetingSession(){
   meetingPanel.replaceChildren();
   if(!window.kexpoMeeting || !window.kexpoMeeting.isLoggedIn()){
     const note=document.createElement('p'); note.textContent='商談申請には、ページ上部のログインボタンからログインしてください。'; meetingPanel.appendChild(note); return;
   }
-  const frame=document.createElement('iframe');frame.title='商談申請';frame.src='meeting-ui.html?v=20261230-color-4';frame.style.cssText='width:100%;height:1200px;border:0;display:block';meetingPanel.appendChild(frame);
+  const frame=document.createElement('iframe');frame.title='商談申請';frame.src='meeting-ui.html?v=20261231-meeting-view-1';frame.style.cssText='width:100%;height:1200px;border:0;display:block';meetingPanel.appendChild(frame);
 }
 window.addEventListener('kexpo-session-change',updateMeetingSession);
 window.addEventListener('load',updateMeetingSession);
